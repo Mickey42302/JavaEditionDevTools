@@ -3,7 +3,7 @@
   "id": "mickey42302-devtools",
   "version": "${version}",
   "name": "Development Tools Patch",
-  "description": "This mod unlocks the built-in development tools and provides other patches.",
+  "description": "This mod unlocks the built-in development tools.",
   "authors": [
     "Mickey42302"
   ],
@@ -19,7 +19,7 @@
   ],
   "depends": {
     "fabricloader": ">=0.19.5",
-    "minecraft": ">=26.3",
+    "minecraft": ">=26.4.1",
     "java": ">=25",
     "fabric-api": "*"
   }
